@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DETSARK — Determine. Stark.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="pre-letters" id="preLetters">
+      <span>D</span><span>E</span><span>T</span><span>S</span><span>A</span><span>R</span><span>K</span>
+    </div>
+    <div class="pre-slash"></div>
+    <div class="pre-tagline">DETERMINE &nbsp;&middot;&nbsp; STARK</div>
+    <div class="pre-bar-wrap"><div class="pre-bar-fill"></div></div>
+  </div>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>Free shipping on orders over Rs. 10,000 &nbsp;|&nbsp; Drop Season 01 Now Live &nbsp;|&nbsp; Use code <strong>STARK10</strong> for 10% off</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header id="navbar">
+    <div class="nav-container">
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#" class="brand-logo">DETSARK</a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#products" class="nav-link">Shop</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search" id="searchToggle"><i class="fa fa-search"></i></button>
+        <button class="icon-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Cart">
+          <i class="fa fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SEARCH BAR -->
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <input type="text" id="searchInput" placeholder="Search for clothing, styles..." />
+        <button id="searchClose"><i class="fa fa-times"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-slides">
+
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&auto=format&fit=crop')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tag">Season 01 — 2026</span>
+          <h1 class="hero-title">Wear Your<br /><em>Power</em></h1>
+          <p class="hero-sub">Built for the bold. Worn by the relentless.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+            <a href="#collections" class="btn btn-outline">Explore Drop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1600&auto=format&fit=crop')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tag">The Stark Edit</span>
+          <h1 class="hero-title">No<br /><em>Compromise</em></h1>
+          <p class="hero-sub">Stark cuts. Determined spirit. One brand.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Shop The Edit</a>
+            <a href="#collections" class="btn btn-outline">View Lookbook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1600&auto=format&fit=crop')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tag">Limited Edition</span>
+          <h1 class="hero-title">Born<br /><em>Relentless</em></h1>
+          <p class="hero-sub">Every piece a declaration. Every stitch a statement.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Shop Collection</a>
+            <a href="#about" class="btn btn-outline">Our Manifesto</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-nav">
+      <button class="hero-prev" id="heroPrev"><i class="fa fa-chevron-left"></i></button>
+      <div class="hero-dots" id="heroDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <button class="hero-next" id="heroNext"><i class="fa fa-chevron-right"></i></button>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>No Compromise</span><span class="dot-sep">&#9679;</span>
+      <span>Determine &amp; Stark</span><span class="dot-sep">&#9679;</span>
+      <span>Built For The Bold</span><span class="dot-sep">&#9679;</span>
+      <span>Sri Lanka's Edge</span><span class="dot-sep">&#9679;</span>
+      <span>Drop Season 01</span><span class="dot-sep">&#9679;</span>
+      <span>No Compromise</span><span class="dot-sep">&#9679;</span>
+      <span>Determine &amp; Stark</span><span class="dot-sep">&#9679;</span>
+      <span>Built For The Bold</span><span class="dot-sep">&#9679;</span>
+      <span>Sri Lanka's Edge</span><span class="dot-sep">&#9679;</span>
+      <span>Drop Season 01</span><span class="dot-sep">&#9679;</span>
+    </div>
+  </div>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Collections</span>
+        <h2 class="section-title">Shop By Category</h2>
+        <p class="section-sub">Curated for those who dress with intent</p>
+      </div>
+
+      <div class="collections-grid">
+        <div class="collection-card large" data-category="men">
+          <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&auto=format&fit=crop" alt="Men's Collection" />
+          <div class="collection-info">
+            <span class="col-label">Men's</span>
+            <h3>The Determined Man</h3>
+            <a href="#products" class="col-link">Explore <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="collection-card" data-category="women">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&auto=format&fit=crop" alt="Women's Collection" />
+          <div class="collection-info">
+            <span class="col-label">Women's</span>
+            <h3>Stark Feminine</h3>
+            <a href="#products" class="col-link">Explore <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="collection-card" data-category="accessories">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop" alt="Accessories" />
+          <div class="collection-info">
+            <span class="col-label">Accessories</span>
+            <h3>The Statement Piece</h3>
+            <a href="#products" class="col-link">Explore <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured</span>
+        <h2 class="section-title">Trending Now</h2>
+        <p class="section-sub">Hand-picked from the Detsark Drop Season 01</p>
+      </div>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+        <button class="filter-btn" data-filter="new">New Arrivals</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-category="women new">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop" alt="Noir Structured Dress" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="1" data-name="Noir Structured Dress" data-price="12900">Quick Add</button>
+            </div>
+            <span class="product-badge new-badge">New</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Women</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i> <small>(42)</small></div>
+            </div>
+            <h4 class="product-name">Noir Structured Dress</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 12,900</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="men">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1594938298603-4e7d46c04e95?w=600&auto=format&fit=crop" alt="Sharp Tactical Shirt" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="2" data-name="Sharp Tactical Shirt" data-price="8900">Quick Add</button>
+            </div>
+            <span class="product-badge sale-badge">Sale</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Men</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i> <small>(28)</small></div>
+            </div>
+            <h4 class="product-name">Sharp Tactical Shirt</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 8,900</span>
+              <span class="price-old">Rs. 11,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="accessories new">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&auto=format&fit=crop" alt="Command Leather Bag" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="3" data-name="Command Leather Bag" data-price="18500">Quick Add</button>
+            </div>
+            <span class="product-badge new-badge">New</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Accessories</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i> <small>(67)</small></div>
+            </div>
+            <h4 class="product-name">Command Leather Bag</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 18,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="men new">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&auto=format&fit=crop" alt="Precision Slim Pants" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="4" data-name="Precision Slim Pants" data-price="9900">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Men</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i> <small>(19)</small></div>
+            </div>
+            <h4 class="product-name">Precision Slim Pants</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 9,900</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="women">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&auto=format&fit=crop" alt="Power Blazer" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="5" data-name="Power Blazer" data-price="21500">Quick Add</button>
+            </div>
+            <span class="product-badge sale-badge">Sale</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Women</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i> <small>(33)</small></div>
+            </div>
+            <h4 class="product-name">Power Blazer</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 21,500</span>
+              <span class="price-old">Rs. 26,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="accessories">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&auto=format&fit=crop" alt="Signature Neck Piece" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="6" data-name="Signature Neck Piece" data-price="6500">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Accessories</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i> <small>(52)</small></div>
+            </div>
+            <h4 class="product-name">Signature Neck Piece</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 6,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="women new">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=600&auto=format&fit=crop" alt="Rebel Knit" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="7" data-name="Rebel Knit" data-price="13500">Quick Add</button>
+            </div>
+            <span class="product-badge new-badge">New</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Women</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i> <small>(15)</small></div>
+            </div>
+            <h4 class="product-name">Rebel Knit</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 13,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="men">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&auto=format&fit=crop" alt="Stealth Hoodie" />
+            <div class="product-overlay">
+              <button class="quick-add" data-id="8" data-name="Stealth Hoodie" data-price="11500">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Men</span>
+              <div class="product-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i> <small>(37)</small></div>
+            </div>
+            <h4 class="product-name">Stealth Hoodie</h4>
+            <div class="product-price-row">
+              <span class="price">Rs. 11,500</span>
+              <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="view-all-wrap">
+        <a href="#" class="btn btn-dark">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <span class="promo-tag">Limited Time</span>
+      <h2>20% Off Your First Drop</h2>
+      <p>Become a founding member of the Detsark movement and unlock exclusive access.</p>
+      <a href="#newsletter" class="btn btn-gold">Claim Offer</a>
+    </div>
+    <div class="promo-img">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&auto=format&fit=crop" alt="Promo" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=700&auto=format&fit=crop" alt="About Detsark" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&auto=format&fit=crop" alt="Fashion detail" />
+        </div>
+        <div class="about-stat-card">
+          <strong>10K+</strong>
+          <span>Bold Individuals</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="section-tag">Our Manifesto</span>
+        <h2 class="section-title">Forged in Determination</h2>
+        <p>Detsark was built for two kinds of people — the Determined and the Stark. Those who wake up with purpose and those who refuse to blend in. We craft clothing that matches that energy.</p>
+        <p>No excess. No noise. Every piece is intentional — designed to command presence and built to endure. This is fashion with a backbone.</p>
+
+        <div class="about-values">
+          <div class="value-item">
+            <i class="fa fa-bolt"></i>
+            <div>
+              <strong>No Compromise</strong>
+              <p>Uncompromising quality</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <i class="fa fa-gem"></i>
+            <div>
+              <strong>Built to Last</strong>
+              <p>Crafted for endurance</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <i class="fa fa-truck"></i>
+            <div>
+              <strong>Fast Delivery</strong>
+              <p>Free on orders Rs. 10,000+</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <i class="fa fa-undo"></i>
+            <div>
+              <strong>Easy Returns</strong>
+              <p>30-day hassle free</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#products" class="btn btn-primary">Shop The Drop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section bg-dark" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag gold">What They Say</span>
+        <h2 class="section-title">Worn. Loved. Repeated.</h2>
+      </div>
+
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="t-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+          <p>"The Noir Structured Dress is exactly what I was looking for — sharp, powerful, and impossible to ignore. Detsark gets it."</p>
+          <div class="t-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M." />
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Fashion Blogger</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="t-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+          <p>"The Sharp Tactical Shirt is a game-changer. Structured, clean, and commands the room. This is what Sri Lankan fashion should be."</p>
+          <div class="t-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James T." />
+            <div>
+              <strong>James T.</strong>
+              <span>Creative Director</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="t-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <p>"Fast, confident, bold. Detsark doesn't make clothes — they make statements. The Command Bag is my daily essential now."</p>
+          <div class="t-author">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Aisha K." />
+            <div>
+              <strong>Aisha K.</strong>
+              <span>Stylist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-nav">
+        <button class="t-btn" id="tPrev"><i class="fa fa-chevron-left"></i></button>
+        <button class="t-btn" id="tNext"><i class="fa fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="newsletter-section">
+    <div class="newsletter-inner">
+      <span class="section-tag gold">Stay Sharp</span>
+      <h2>Join the Movement</h2>
+      <p>Early access to drops, exclusive member offers, and dispatches from the Detsark universe — straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="form-group">
+          <input type="email" id="emailInput" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+        </div>
+        <small>No spam, ever. Unsubscribe anytime.</small>
+      </form>
+      <div class="newsletter-success" id="newsletterSuccess">
+        <i class="fa fa-check-circle"></i> You're in. Check your inbox for your 20% off code.
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section bg-light">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Reach Us</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Have a question or need help finding your next power piece? Our team is ready.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <span>hello@detsark.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-phone"></i>
+            <div>
+              <strong>Phone</strong>
+              <span>+94 11 XXX XXXX</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-map-marker-alt"></i>
+            <div>
+              <strong>Studio</strong>
+              <span>Colombo 03, Sri Lanka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="input-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Jane" required />
+          </div>
+          <div class="input-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Doe" required />
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="input-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Order inquiry" />
+        </div>
+        <div class="input-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="How can we help you?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-logo">DETSARK</span>
+        <p>Determine. Stark. — Built for those who wear their identity without apology.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New Drops</a></li>
+          <li><a href="#">Men's Collection</a></li>
+          <li><a href="#">Women's Collection</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Manifesto</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Detsark. Determine. Stark. All rights reserved.</p>
+      <div class="payment-icons">
+        <i class="fab fa-cc-visa"></i>
+        <i class="fab fa-cc-mastercard"></i>
+        <i class="fab fa-cc-amex"></i>
+        <i class="fab fa-cc-paypal"></i>
+        <i class="fab fa-apple-pay"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Bag <span id="cartItemCount">(0)</span></h3>
+      <button class="close-cart" id="closeCart"><i class="fa fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fa fa-shopping-bag"></i>
+        <p>Your bag is empty</p>
+        <a href="#products" class="btn btn-primary" id="cartShopBtn">Shop Now</a>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">Rs. 0</strong>
+      </div>
+      <button class="btn btn-primary full-width">Checkout</button>
+      <button class="btn btn-outline full-width" id="clearCartBtn">Clear Bag</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
